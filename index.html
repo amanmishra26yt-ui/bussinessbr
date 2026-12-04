@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BizPlan — Business Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">B</span><span>bizplan<span class="brand-dot">.</span></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav>
+        <a class="nav-link active" href="#"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#tasks"><span>✓</span> My tasks <span class="nav-count">4</span></a>
+        <a class="nav-link" href="#goals"><span>◎</span> Goals</a>
+        <a class="nav-link" href="#budget"><span>▤</span> Budget</a>
+        <a class="nav-link" href="#timeline"><span>◷</span> Timeline</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✦</div><strong>Need a hand?</strong><p>Keep your business moving with a clear plan.</p><a href="#tips">Explore tips →</a></div>
+        <div class="profile"><div class="avatar">AM</div><div><strong>Alex Morgan</strong><small>Workspace owner</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
+        <div class="top-actions"><span class="date">Friday, December 4, 2026</span><button class="icon-btn" aria-label="Notifications">♧</button><div class="avatar small">AM</div></div>
+      </header>
+
+      <section class="welcome">
+        <div><p class="eyebrow">YOUR BUSINESS, IN FOCUS</p><h1>Good morning, Alex <span>✦</span></h1><p class="subheading">A little progress every day adds up to big results. Here's your snapshot.</p></div>
+        <button class="primary-btn" onclick="window.print()">＋ Export plan</button>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>Monthly revenue goal</span><span class="stat-icon purple">↗</span></div><h2>$12,500</h2><div class="stat-foot"><span class="positive">↑ 12.8%</span><span>vs. last month</span></div><div class="progress"><i style="width:72%"></i></div><small>72% of your monthly target</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Active projects</span><span class="stat-icon blue">▧</span></div><h2>08</h2><div class="stat-foot"><span class="positive">+2 projects</span><span>this month</span></div><div class="mini-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:85%"></i><i style="height:72%"></i><i style="height:100%"></i></div></article>
+        <article class="stat-card"><div class="stat-top"><span>Tasks completed</span><span class="stat-icon orange">✓</span></div><h2>24<span class="muted-number">/ 32</span></h2><div class="stat-foot"><span class="positive">75% done</span><span>this week</span></div><div class="progress orange-progress"><i style="width:75%"></i></div><small>8 tasks left to complete</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Business health</span><span class="stat-icon green">✧</span></div><h2>Excellent</h2><div class="stat-foot"><span class="positive">On track</span><span>based on your goals</span></div><div class="health-pills"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="empty"></i></div></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel goals-panel" id="goals">
+          <div class="panel-heading"><div><h3>Quarterly goals</h3><p>Keep your biggest priorities moving.</p></div><a href="#">View all goals ↗</a></div>
+          <div class="goal-row"><div class="goal-symbol violet">↗</div><div class="goal-info"><strong>Grow monthly revenue</strong><small>Reach $12,500 in monthly sales</small><div class="progress"><i style="width:72%"></i></div></div><b>72%</b></div>
+          <div class="goal-row"><div class="goal-symbol sky">♙</div><div class="goal-info"><strong>Expand the customer base</strong><small>Acquire 50 new customers</small><div class="progress blue-progress"><i style="width:48%"></i></div></div><b>48%</b></div>
+          <div class="goal-row"><div class="goal-symbol peach">✧</div><div class="goal-info"><strong>Launch new service</strong><small>Prepare and launch by Dec 20</small><div class="progress orange-progress"><i style="width:85%"></i></div></div><b>85%</b></div>
+        </article>
+
+        <article class="panel tasks-panel" id="tasks">
+          <div class="panel-heading"><div><h3>Today's priorities</h3><p>Small steps, meaningful progress.</p></div><a href="#">See all ↗</a></div>
+          <label class="task"><input type="checkbox"><span class="checkmark"></span><span class="task-copy"><strong>Review November finances</strong><small>Finance · 10:00 AM</small></span><em class="tag urgent">High</em></label>
+          <label class="task"><input type="checkbox"><span class="checkmark"></span><span class="task-copy"><strong>Send proposal to new client</strong><small>Sales · 1:30 PM</small></span><em class="tag medium">Medium</em></label>
+          <label class="task"><input type="checkbox"><span class="checkmark"></span><span class="task-copy"><strong>Update social media calendar</strong><small>Marketing · 3:00 PM</small></span><em class="tag low">Low</em></label>
+          <label class="task"><input type="checkbox"><span class="checkmark"></span><span class="task-copy"><strong>Team weekly check-in</strong><small>Operations · 4:30 PM</small></span><em class="tag medium">Medium</em></label>
+        </article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel budget-panel" id="budget">
+          <div class="panel-heading"><div><h3>Budget overview</h3><p>Planned vs. actual spending</p></div><a href="#">Details ↗</a></div>
+          <div class="budget-total"><strong>$8,420</strong><span>of $10,000 monthly budget</span></div>
+          <div class="budget-track"><i></i></div>
+          <div class="budget-legend"><span><i class="dot purple-dot"></i>Spent <b>$8,420</b></span><span><i class="dot grey-dot"></i>Remaining <b>$1,580</b></span></div>
+        </article>
+        <article class="panel timeline-panel" id="timeline">
+          <div class="panel-heading"><div><h3>Upcoming milestones</h3><p>What's coming up next</p></div><a href="#">Full timeline ↗</a></div>
+          <div class="milestone"><div class="milestone-date"><b>10</b><small>DEC</small></div><div><strong>Finalize brand identity</strong><small>Design & marketing</small></div><span class="milestone-status">In progress</span></div>
+          <div class="milestone"><div class="milestone-date"><b>15</b><small>DEC</small></div><div><strong>Client onboarding launch</strong><small>Operations</small></div><span class="milestone-status planned">Planned</span></div>
+          <div class="milestone"><div class="milestone-date"><b>20</b><small>DEC</small></div><div><strong>New service goes live</strong><small>Product launch</small></div><span class="milestone-status planned">Planned</span></div>
+        </article>
+      </section>
+      <footer>Made for big ideas and better business days. <span>BizPlan Workspace © 2026</span></footer>
+    </main>
+  </div>
+</body>
+</html>
